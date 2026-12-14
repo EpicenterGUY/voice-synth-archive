@@ -2,9 +2,9 @@
   "schema": 3,
   "source": "TouhouDB",
   "api": "https://touhoudb.com/api",
-  "generatedAt": "2026-12-07T00:30:34.398Z",
-  "totalCount": 191308,
-  "indexed": 191308,
+  "generatedAt": "2026-12-14T08:08:46.387Z",
+  "totalCount": 191500,
+  "indexed": 191500,
   "shardSize": 1000,
   "shardCount": 192,
   "files": [
@@ -966,64 +966,64 @@
     {
       "file": "shard-191.json",
       "start": 191000,
-      "count": 308
+      "count": 500
     }
   ],
   "counts": {
     "original": 593,
-    "fanOriginal": 8232,
-    "arrangement": 182483,
-    "mediaCandidates": 75024,
+    "fanOriginal": 8278,
+    "arrangement": 182629,
+    "mediaCandidates": 75135,
     "categories": {
       "official-original": 593,
-      "other-related": 4703,
-      "arrangement": 146675,
-      "rearrangement": 13799,
-      "short-version": 2429,
-      "cover": 2900,
-      "instrumental": 10106,
-      "remaster": 1871,
-      "fan-original": 8232
+      "other-related": 4687,
+      "arrangement": 146741,
+      "rearrangement": 13836,
+      "short-version": 2433,
+      "cover": 2909,
+      "instrumental": 10126,
+      "remaster": 1897,
+      "fan-original": 8278
     },
     "categoryMediaCandidates": {
       "official-original": 557,
       "other-related": 777,
-      "arrangement": 60814,
-      "rearrangement": 5473,
-      "short-version": 533,
-      "cover": 748,
-      "instrumental": 1381,
-      "remaster": 693,
-      "fan-original": 4048
+      "arrangement": 60847,
+      "rearrangement": 5512,
+      "short-version": 537,
+      "cover": 758,
+      "instrumental": 1386,
+      "remaster": 694,
+      "fan-original": 4067
     },
     "categoryYoutubeCandidates": {
       "official-original": 553,
       "other-related": 525,
-      "arrangement": 48840,
-      "rearrangement": 4501,
-      "short-version": 382,
-      "cover": 678,
-      "instrumental": 999,
-      "remaster": 519,
-      "fan-original": 2828
+      "arrangement": 48884,
+      "rearrangement": 4540,
+      "short-version": 386,
+      "cover": 686,
+      "instrumental": 1004,
+      "remaster": 520,
+      "fan-original": 2831
     },
     "categoryViewTracks": {
       "official-original": 551,
       "other-related": 526,
-      "arrangement": 48046,
-      "rearrangement": 4419,
-      "short-version": 373,
-      "cover": 666,
-      "instrumental": 995,
-      "remaster": 510,
-      "fan-original": 2739
+      "arrangement": 48129,
+      "rearrangement": 4459,
+      "short-version": 377,
+      "cover": 675,
+      "instrumental": 1000,
+      "remaster": 511,
+      "fan-original": 2743
     }
   },
   "providers": {
-    "youtube": 69127,
-    "niconico": 10785,
-    "bandcamp": 12848,
-    "soundcloud": 4381,
+    "youtube": 69278,
+    "niconico": 10787,
+    "bandcamp": 12850,
+    "soundcloud": 4398,
     "bilibili": 779,
     "piapro": 11
   },
@@ -1037,32 +1037,32 @@
   ],
   "viewCoverage": {
     "providers": {
-      "youtube": 67606,
-      "niconico": 568,
-      "bilibili": 5
+      "youtube": 67783,
+      "niconico": 583,
+      "bilibili": 10
     },
     "candidates": {
-      "youtube": 68938,
-      "niconico": 9550,
-      "soundcloud": 3655,
+      "youtube": 69090,
+      "niconico": 9552,
+      "soundcloud": 3671,
       "piapro": 7,
       "bilibili": 771,
-      "bandcamp": 12451
+      "bandcamp": 12453
     },
     "ratios": {
-      "youtube": 0.9806782906379645,
-      "niconico": 0.059476439790575916,
+      "youtube": 0.9810826458242872,
+      "niconico": 0.061034338358458964,
       "soundcloud": 0,
       "piapro": 0,
-      "bilibili": 0.00648508430609598,
+      "bilibili": 0.01297016861219196,
       "bandcamp": 0
     },
-    "tracks": 58825,
-    "media": 68179,
+    "tracks": 58971,
+    "media": 68376,
     "youtubeKeyConfigured": true,
     "popularityEligible": true,
     "mode": "youtube-major",
-    "rankedTracks": 58825,
+    "rankedTracks": 58971,
     "supportedProviders": [
       "youtube",
       "niconico",
