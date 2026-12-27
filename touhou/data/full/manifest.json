@@ -2,11 +2,11 @@
   "schema": 3,
   "source": "TouhouDB",
   "api": "https://touhoudb.com/api",
-  "generatedAt": "2026-12-20T21:52:54.539Z",
-  "totalCount": 191677,
-  "indexed": 191677,
+  "generatedAt": "2026-12-27T22:35:26.785Z",
+  "totalCount": 192190,
+  "indexed": 192190,
   "shardSize": 1000,
-  "shardCount": 192,
+  "shardCount": 193,
   "files": [
     {
       "file": "shard-000.json",
@@ -966,64 +966,69 @@
     {
       "file": "shard-191.json",
       "start": 191000,
-      "count": 677
+      "count": 1000
+    },
+    {
+      "file": "shard-192.json",
+      "start": 192000,
+      "count": 190
     }
   ],
   "counts": {
     "original": 593,
-    "fanOriginal": 8282,
-    "arrangement": 182802,
-    "mediaCandidates": 76121,
+    "fanOriginal": 8321,
+    "arrangement": 183276,
+    "mediaCandidates": 76701,
     "categories": {
       "official-original": 593,
-      "other-related": 4724,
-      "arrangement": 146819,
-      "rearrangement": 13848,
-      "short-version": 2463,
-      "cover": 2915,
-      "instrumental": 10136,
-      "remaster": 1897,
-      "fan-original": 8282
+      "other-related": 4684,
+      "arrangement": 147144,
+      "rearrangement": 13930,
+      "short-version": 2517,
+      "cover": 2922,
+      "instrumental": 10151,
+      "remaster": 1928,
+      "fan-original": 8321
     },
     "categoryMediaCandidates": {
       "official-original": 558,
-      "other-related": 790,
-      "arrangement": 61263,
-      "rearrangement": 5601,
-      "short-version": 786,
-      "cover": 787,
-      "instrumental": 1491,
+      "other-related": 789,
+      "arrangement": 61714,
+      "rearrangement": 5651,
+      "short-version": 791,
+      "cover": 799,
+      "instrumental": 1547,
       "remaster": 721,
-      "fan-original": 4124
+      "fan-original": 4131
     },
     "categoryYoutubeCandidates": {
       "official-original": 554,
-      "other-related": 527,
-      "arrangement": 49297,
-      "rearrangement": 4606,
-      "short-version": 634,
-      "cover": 715,
-      "instrumental": 1109,
+      "other-related": 530,
+      "arrangement": 49398,
+      "rearrangement": 4624,
+      "short-version": 636,
+      "cover": 727,
+      "instrumental": 1165,
       "remaster": 537,
-      "fan-original": 2876
+      "fan-original": 2878
     },
     "categoryViewTracks": {
       "official-original": 552,
-      "other-related": 528,
-      "arrangement": 48454,
-      "rearrangement": 4525,
-      "short-version": 625,
-      "cover": 704,
-      "instrumental": 1105,
+      "other-related": 531,
+      "arrangement": 48620,
+      "rearrangement": 4543,
+      "short-version": 627,
+      "cover": 715,
+      "instrumental": 1161,
       "remaster": 530,
-      "fan-original": 2773
+      "fan-original": 2789
     }
   },
   "providers": {
-    "youtube": 70936,
-    "niconico": 10788,
-    "bandcamp": 13046,
-    "soundcloud": 4399,
+    "youtube": 71178,
+    "niconico": 10791,
+    "bandcamp": 13569,
+    "soundcloud": 4404,
     "bilibili": 779,
     "piapro": 11
   },
@@ -1037,32 +1042,32 @@
   ],
   "viewCoverage": {
     "providers": {
-      "youtube": 69327,
-      "niconico": 597,
-      "bilibili": 7
+      "youtube": 69652,
+      "niconico": 562,
+      "bilibili": 9
     },
     "candidates": {
-      "youtube": 70744,
-      "niconico": 9553,
-      "soundcloud": 3672,
+      "youtube": 70986,
+      "niconico": 9556,
+      "soundcloud": 3677,
       "piapro": 7,
       "bilibili": 771,
-      "bandcamp": 12649
+      "bandcamp": 13172
     },
     "ratios": {
-      "youtube": 0.9799700327943006,
-      "niconico": 0.06249345755260128,
+      "youtube": 0.9812075620544897,
+      "niconico": 0.05881121808287987,
       "soundcloud": 0,
       "piapro": 0,
-      "bilibili": 0.009079118028534372,
+      "bilibili": 0.011673151750972763,
       "bandcamp": 0
     },
-    "tracks": 59796,
-    "media": 69931,
+    "tracks": 60068,
+    "media": 70223,
     "youtubeKeyConfigured": true,
     "popularityEligible": true,
     "mode": "youtube-major",
-    "rankedTracks": 59796,
+    "rankedTracks": 60068,
     "supportedProviders": [
       "youtube",
       "niconico",
@@ -1080,7 +1085,7 @@
   "lookup": {
     "path": "lookup",
     "bucketSize": 1000,
-    "bucketCount": 203,
+    "bucketCount": 204,
     "format": "[id,q,s,qp,sp,qi,si,qv,sv,vt,vm,vp,vc,dc,dsc,da,dm,viewMedia]"
   },
   "ranking": {
